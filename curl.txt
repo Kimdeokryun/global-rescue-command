@@ -1,0 +1,4 @@
+curl -X POST "https://api-m.sandbox.paypal.com/v1/oauth2/token" \
+  -u "AfiAUDrgWPD34CCAT15p95IfsN7Bp44Lmhx2LhCuoQbwoCN2C7XoktF9lyCemfaFhUar-vvOFsmQMqPO:EE7sjHezX3NdGaLp53_Qceu6mefDUmGCW-_CU8EM2VWVBpGVE3cQ_h11C90rN6zXTu6xOOoNSyWYUJH_" \
+  -H "Content-Type: application/x-www-form-urlencoded" \
+  -d "grant_type=client_credentials"
