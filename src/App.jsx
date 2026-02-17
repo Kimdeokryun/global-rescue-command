@@ -1,4 +1,5 @@
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import PayPalWrapper from './components/PayPalWrapper';
 import LandingPage from './pages/LandingPage';
@@ -53,6 +54,7 @@ function App() {
             <Router>
                 <AuthProvider>
                     <AppRoutes />
+                    <SpeedInsights />
                 </AuthProvider>
             </Router>
         </PayPalWrapper>
